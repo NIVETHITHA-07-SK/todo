@@ -1,0 +1,18 @@
+{
+  "name": "NIVETHITHA S K",
+  "version": "0.0.0",//version 
+  "private": true, // private project or not
+  "dependencies": {
+    "react": "^18.1.0",//framework 
+    "react-dom": "^18.1.0" //DOM
+  },
+  "scripts": {
+    "start": "react-scripts start", //npm run start(to strt a project )
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  },
+  "devDependencies": {
+    "react-scripts": "latest"
+  }
+}
